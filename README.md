@@ -38,7 +38,7 @@ Here are some ideas to get you started:
 <br>
 [![Ubuntu](https://skillicons.dev/icons?i=ubuntu)](https://ubuntu.com/)
 
-## Languages, Services, and Tools I've Been Learning
+## Languages, Systems, and Tools I've Been Learning
 
 [![Python](https://skillicons.dev/icons?i=py)](https://docs.python.org/3/)
 [![Java](https://skillicons.dev/icons?i=java)](https://docs.oracle.com/en/java/)
